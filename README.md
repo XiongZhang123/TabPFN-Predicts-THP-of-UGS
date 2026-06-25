@@ -48,7 +48,7 @@ T-T/
 │   ├── x2_tabpfn_shap_analysis.png        # SHAP Beeswarm plot
 │   └── x2_shap_dependence_plot.png        # Feature dependence plot
 └── tabpfn-weights/                        # TabPFN Model Weights
-    ├── tabpfn-v3-regressor-v3_default.ckpt
+    ├── tabpfn-v3-regressor-v3_default.ckpt(You can find the download instructions in the README.md file under the tabpfn-weights directory.)
     └── config.json
 ```
 
